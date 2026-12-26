@@ -1,0 +1,16 @@
+# 复制本文件为 application-local.yml（已加入 .gitignore，不会提交到 Git）
+# 按你本机 MySQL 与 Linux 虚拟机 Redis 实际信息修改即可
+
+spring:
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3306/fast_takeout?useUnicode=true&characterEncoding=utf-8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false
+    username: root
+    password: your_mysql_password
+  data:
+    redis:
+      # 填入你的 Linux 虚拟机 IP（例如 192.168.xxx.xxx）
+      host: 192.168.1.100
+      port: 6379
+      # 如果 Redis 没有设置密码，留空 "" 即可
+      password: ""
+      database: 0
